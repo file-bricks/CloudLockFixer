@@ -97,7 +97,7 @@ CloudLockFixer integrates harmoniously into the file-bricks and open-bricks suit
 - `file-bricks/ExplorerPro`: Advanced multi-tab desktop file manager with inline preview.
 - `file-bricks/ProSync`: Robust multi-target file and directory synchronizer.
 - `open-bricks`: Open-source umbrella foundation establishing local-first standards.
-- `ellmos-ai/system-auditor`: Automated host and multi-agent compliance verification.
+- `open201miles/system-auditor`: Automated host and multi-agent compliance verification.
 - `dev-bricks/automizer-for-claude-desktop`: Desktop workflow automation and bridging.
 
 
