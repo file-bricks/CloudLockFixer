@@ -224,7 +224,7 @@ def test_sibling_ecosystem_and_urls() -> None:
         "file-bricks/SoftwareCenter",
         "file-bricks/knowledgedigest",
         "open-bricks",
-        "ellmos-ai/system-auditor",
+        "open201miles/system-auditor",
         "ellmos-ai/file-collect-sort-action",
         "dev-bricks/automizer-for-claude-desktop",
         "doc-bricks/USR_pic2pic",

@@ -329,7 +329,7 @@ CloudLockFixer forma parte del ecosistema para escritorio y desarrolladores de *
 | **file-bricks/SoftwareCenter** | Portafolio de aplicaciones de escritorio y hub del entorno local | Cabina central de la estación de trabajo | [Repositorio](https://github.com/file-bricks/SoftwareCenter) |
 | **file-bricks/knowledgedigest** | Motor de indexación y síntesis de conocimiento multifuente | Análisis de documentos de escritorio | [Repositorio](https://github.com/file-bricks/knowledgedigest) |
 | **open-bricks** | Ecosistema paraguas de herramientas y software de código abierto | Gobernanza arquitectónica | [Repositorio](https://github.com/open-bricks) |
-| **ellmos-ai/system-auditor** | Auditor del sistema multihost e inspector de configuraciones | Verificación operativa | [Repositorio](https://github.com/ellmos-ai/system-auditor) |
+| **open201miles/system-auditor** | Auditor del sistema multihost e inspector de configuraciones | Verificación operativa | [Repositorio](https://github.com/open201miles/system-auditor) |
 | **ellmos-ai/file-collect-sort-action** | Organización declarativa de archivos y automatización del ciclo de vida | Clasificador de archivos basado en invariantes | [Repositorio](https://github.com/ellmos-ai/file-collect-sort-action) |
 | **dev-bricks/automizer-for-claude-desktop** | Puesta en escena segura de procesos e inyector de configuración | Automatización de escritorio agéntica | [Repositorio](https://github.com/dev-bricks/automizer-for-claude-desktop) |
 | **doc-bricks/USR_pic2pic** | Conversión offline de formatos de imagen y control visual de calidad | Herramientas multimedia locales | [Repositorio](https://github.com/doc-bricks/USR_pic2pic) |

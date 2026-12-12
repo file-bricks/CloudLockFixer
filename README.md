@@ -553,7 +553,7 @@ CloudLockFixer integrates into the **file-bricks** and **open-bricks** desktop a
 | **file-bricks/SoftwareCenter** | Desktop application portfolio and local environment hub | Central workstation cockpit | [Repository](https://github.com/file-bricks/SoftwareCenter) |
 | **file-bricks/knowledgedigest** | Multi-source knowledge indexing and digest engine | Desktop document analysis | [Repository](https://github.com/file-bricks/knowledgedigest) |
 | **open-bricks** | Umbrella open-source software and tooling collective | Architectural governance | [Repository](https://github.com/open-bricks) |
-| **ellmos-ai/system-auditor** | Multi-host system auditor and configuration inspector | Operational verification | [Repository](https://github.com/ellmos-ai/system-auditor) |
+| **open201miles/system-auditor** | Multi-host system auditor and configuration inspector | Operational verification | [Repository](https://github.com/open201miles/system-auditor) |
 | **ellmos-ai/file-collect-sort-action** | Declarative file organization and lifecycle automation | Invariant-driven file sorter | [Repository](https://github.com/ellmos-ai/file-collect-sort-action) |
 | **dev-bricks/automizer-for-claude-desktop** | Safe process staging and configuration injector | Agentic desktop automation | [Repository](https://github.com/dev-bricks/automizer-for-claude-desktop) |
 | **doc-bricks/USR_pic2pic** | Offline image format conversion and visual QA | Local-first media tooling | [Repository](https://github.com/doc-bricks/USR_pic2pic) |
